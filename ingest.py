@@ -2,7 +2,6 @@
 Run once to build the FAISS vector index from sample_docs/*.txt
 Usage: python ingest.py
 """
-
 import glob
 import os
 
